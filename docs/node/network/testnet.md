@@ -85,8 +85,8 @@ This chapter contains parameters for various ParaTimes known to be deployed on t
   * [26.6](https://github.com/oasisprotocol/oasis-core/releases/tag/v26.6)
 * Runtime identifier:
   * `00000000000000000000000000000000000000000000000072c8215e60d5bca7`
-* Runtime bundle version (or [build your own](https://github.com/oasisprotocol/emerald-paratime/tree/v11.0.0-testnet#building)):
-  * [11.0.0-testnet](https://github.com/oasisprotocol/emerald-paratime/releases/tag/v11.0.0-testnet)
+* Runtime bundle version (or [build your own](https://github.com/oasisprotocol/emerald-paratime/tree/v12.0.0-testnet#building)):
+  * [12.0.0-testnet](https://github.com/oasisprotocol/emerald-paratime/releases/tag/v12.0.0-testnet)
 * Web3 Gateway version:
   * [5.3.4](https://github.com/oasisprotocol/oasis-web3-gateway/releases/tag/v5.3.4)
 

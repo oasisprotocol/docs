@@ -43,7 +43,7 @@ Feel free to use other seed nodes besides the one provided here.
 :::
 
 * [Oasis Core](https://github.com/oasisprotocol/oasis-core) version:
-  * [26.5](https://github.com/oasisprotocol/oasis-core/releases/tag/v26.5)
+  * [26.6](https://github.com/oasisprotocol/oasis-core/releases/tag/v26.6)
 * [Oasis Rosetta Gateway](https://github.com/oasisprotocol/oasis-rosetta-gateway) version:
   * [2.8.0](https://github.com/oasisprotocol/oasis-rosetta-gateway/releases/tag/v2.8.0)
 
@@ -62,38 +62,38 @@ This chapter contains parameters for various ParaTimes known to be deployed on t
 ### Sapphire
 
 * Oasis Core version:
-  * [26.5](https://github.com/oasisprotocol/oasis-core/releases/tag/v26.5)
+  * [26.6](https://github.com/oasisprotocol/oasis-core/releases/tag/v26.6)
 * Runtime identifier:
   * `000000000000000000000000000000000000000000000000a6d1e3ebf60dff6c`
 * Runtime bundle version:
-  * [1.3.0-testnet](https://github.com/oasisprotocol/sapphire-paratime/releases/tag/v1.3.0-testnet)
+  * [1.4.0-testnet](https://github.com/oasisprotocol/sapphire-paratime/releases/tag/v1.4.0-testnet)
 * Web3 Gateway version:
   * [5.3.4](https://github.com/oasisprotocol/oasis-web3-gateway/releases/tag/v5.3.4)
 
 ### Cipher
 
 * Oasis Core version:
-  * [26.5](https://github.com/oasisprotocol/oasis-core/releases/tag/v26.5)
+  * [26.6](https://github.com/oasisprotocol/oasis-core/releases/tag/v26.6)
 * Runtime identifier:
   * `0000000000000000000000000000000000000000000000000000000000000000`
 * Runtime bundle version:
-  * [3.7.1-testnet](https://github.com/oasisprotocol/cipher-paratime/releases/tag/v3.7.1-testnet)
+  * [3.8.0-testnet](https://github.com/oasisprotocol/cipher-paratime/releases/tag/v3.8.0-testnet)
 
 ### Emerald
 
 * Oasis Core version:
-  * [26.5](https://github.com/oasisprotocol/oasis-core/releases/tag/v26.5)
+  * [26.6](https://github.com/oasisprotocol/oasis-core/releases/tag/v26.6)
 * Runtime identifier:
   * `00000000000000000000000000000000000000000000000072c8215e60d5bca7`
-* Runtime bundle version (or [build your own](https://github.com/oasisprotocol/emerald-paratime/tree/v11.0.0-testnet#building)):
-  * [11.0.0-testnet](https://github.com/oasisprotocol/emerald-paratime/releases/tag/v11.0.0-testnet)
+* Runtime bundle version (or [build your own](https://github.com/oasisprotocol/emerald-paratime/tree/v12.0.0-testnet#building)):
+  * [12.0.0-testnet](https://github.com/oasisprotocol/emerald-paratime/releases/tag/v12.0.0-testnet)
 * Web3 Gateway version:
   * [5.3.4](https://github.com/oasisprotocol/oasis-web3-gateway/releases/tag/v5.3.4)
 
 ### Key Manager
 
 * Oasis Core version:
-  * [26.5](https://github.com/oasisprotocol/oasis-core/releases/tag/v26.5)
+  * [26.6](https://github.com/oasisprotocol/oasis-core/releases/tag/v26.6)
 * Runtime identifier:
   * `4000000000000000000000000000000000000000000000004a1a53dff2ae482d`
 * Runtime bundle version:

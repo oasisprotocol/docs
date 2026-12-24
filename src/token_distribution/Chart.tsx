@@ -105,7 +105,7 @@ const TokenDistributionChart = () => {
         dtick: 6,
       },
       yaxis: {
-        title: 'Tokens in Circulation',
+        title: {text: 'Tokens in Circulation'},
         fixedrange: true,
         rangemode: 'nonnegative',
       },

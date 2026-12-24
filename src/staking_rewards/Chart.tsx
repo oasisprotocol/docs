@@ -102,7 +102,7 @@ const StakingRewardsChart = () => {
         tickangle: -45,
       },
       yaxis: {
-        title: 'Estimated Annualized Rewards',
+        title: {text: 'Estimated Annualized Rewards'},
         fixedrange: true,
         tickformat: '0%',
         hoverformat: '.3%',

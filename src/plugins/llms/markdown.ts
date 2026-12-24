@@ -10,7 +10,7 @@ import remarkDirective from 'remark-directive';
 import {
   admonitionTitleToDirectiveLabel,
   escapeMarkdownHeadingIds,
-} from '@docusaurus/utils/lib/markdownUtils';
+} from '@docusaurus/utils';
 import {unified} from 'unified';
 import {visit} from 'unist-util-visit';
 import {

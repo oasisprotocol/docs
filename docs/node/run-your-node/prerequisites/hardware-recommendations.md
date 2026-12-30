@@ -161,8 +161,8 @@ To enable it, see relevant [consensus pruning] and [ParaTime pruning] sections.
 
 :::
 
-[BadgerDB]: https://dgraph.io/docs/badger/
-[badgerdb-ssds]: https://dgraph.io/docs/badger/design/
+[BadgerDB]: https://github.com/dgraph-io/badger/blob/main/docs/index.md
+[badgerdb-ssds]: https://github.com/dgraph-io/badger/blob/main/docs/design.md
 [Cobalt upgrade]: ../../reference/upgrades/cobalt-upgrade.md
 [Damask upgrade]: ../../reference/upgrades/damask-upgrade.md
 [Emerald Mainnet launch]:

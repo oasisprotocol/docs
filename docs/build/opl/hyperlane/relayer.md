@@ -83,5 +83,5 @@ or the more production ready **[Agent Operators guide]**.
 
 :::
 
-[Local Agents guide]: https://docs.hyperlane.xyz/docs/guides/deploy-hyperlane-local-agents
+[Local Agents guide]: https://docs.hyperlane.xyz/docs/guides/chains/deploy-hyperlane-with-local-agents
 [Agent Operators guide]: https://docs.hyperlane.xyz/docs/operate/overview-agents
